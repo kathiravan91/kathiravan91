@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I’m Kathiravan G K 👋
 
-<!--
-**kathiravan91/kathiravan91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Linux (RHEL) and AWS Administrator | DevOps Trainer | Chennai, India**
 
-Here are some ideas to get you started:
+About 23 years in IT infrastructure, including 10 years in finance and capital markets. I now teach Linux and DevOps at Besant Technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+| Area | Tools |
+| --- | --- |
+| Operating systems | Linux (RHEL), Windows Server |
+| Cloud | AWS |
+| Automation | Ansible, Terraform, Bash |
+| Containers and CI/CD | Docker, Jenkins, Git, GitHub |
+| Monitoring and ITSM | Splunk, ServiceNow, Jira |
+
+## 🎓 Certifications
+
+- Red Hat Certified Engineer (RHCE)
+- Red Hat Certified System Administrator (RHCSA)
+- AWS Certified Solutions Architect – Associate
+
+## 💼 Experience
+
+- **Trainer**, Besant Technologies (current)
+- **Technology Analyst**, Infosys (2022 – 2026)
+- **Senior Administrator**, Wipro (2015 – 2022)
+
+## 🏆 Awards
+
+- Infosys Tech Domain Maestro / CIS Unit RAISE Award (2025)
+- Samurai Award, Wipro
+
+## 📚 For my students
+
+- [Daily class notes](https://github.com/kathiravan91/class-notes)
+
+## 📄 Resume
+
+- [View my resume](https://github.com/kathiravan91/resume)
