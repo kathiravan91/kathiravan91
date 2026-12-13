@@ -8,10 +8,10 @@ About 23 years in IT infrastructure, including 10 years in finance and capital m
 
 | Area | Tools |
 | --- | --- |
-| Operating systems | Linux (RHEL), Windows Server |
+| Operating systems | Linux  |
 | Cloud | AWS |
 | Automation | Ansible, Terraform, Bash |
-| Containers and CI/CD | Docker, Jenkins, Git, GitHub |
+| Containers and CI/CD | Docker, Kubernetes, Jenkins, Git, GitHub |
 | Monitoring and ITSM | Splunk, ServiceNow, Jira |
 
 ## 🎓 Certifications
